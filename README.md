@@ -2,7 +2,7 @@
 Select commands for XikeStor SKS8300 switch in English because the manual is in Chinese.
 
 Kagi's AI assistant helped me set up LAGG bonding on this switch (opposite a TrueNAS Core box).
-Same assistant also prepped this guide
+Same assistant prepped this guide
 
 # XikeStor SKS8300-12X — CLI quick reference
 Firmware: <R0002 02/27/2026>   |  Verified: <12/25/2026e>, 1 unit
